@@ -175,6 +175,9 @@ h1 span{display:inline}
 .project-tag{display:inline-block;margin-bottom:10px;padding:3px 11px;border-radius:999px;background:var(--soft);color:var(--blue);font-size:.85rem;font-weight:600}
 .project-tag+.project-tag{margin-left:6px}
 .project-tag-demo{background:#fff4c2;color:#7a5a00}
+.project-tag-live{background:#dcf7ea;color:#0b7a46}
+.project-wide{grid-column:1/-1;display:grid;grid-template-columns:1.35fr 1fr;align-items:center}
+.project-wide img{height:100%;border-bottom:0;border-right:2px solid var(--line)}
 .project h3 small{font-size:.75em;font-weight:500;color:var(--ink-soft)}
 .project-side{display:grid;gap:clamp(1rem,2vw,1.6rem);align-content:start}
 .project-shot{display:block;overflow:hidden}
@@ -564,6 +567,8 @@ mark.todo{padding:1px 5px;border-radius:6px;background:#ffe58a;color:#5c4400;fon
   .quest-path{grid-template-columns:repeat(2,1fr);row-gap:2.4rem}
   .quest-path::before{display:none}
   .projects,.faq-layout,.final-layout{grid-template-columns:1fr}
+  .project-wide{grid-template-columns:1fr}
+  .project-wide img{height:auto;border-right:0;border-bottom:2px solid var(--line)}
 }
 @media(max-width:900px){
   :root{--page-gutter:6%}
