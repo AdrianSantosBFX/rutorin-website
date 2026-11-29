@@ -49,6 +49,7 @@
     <symbol id="tag" viewBox="0 0 32 32"><path d="M4 5v10l13 13 11-11L15 4H5a1 1 0 0 0-1 1Z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/><circle cx="10.5" cy="10.5" r="2.5" fill="currentColor"/></symbol>
     <symbol id="refresh" viewBox="0 0 32 32"><path d="M26 12A10.5 10.5 0 0 0 7 9.5M6 20a10.5 10.5 0 0 0 19 2.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path d="M6 4v6h6M26 28v-6h-6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
     <symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+    <symbol id="chat" viewBox="0 0 24 24"><path d="M5 4h14a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-7l-5 4v-4H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="8.5" cy="10.5" r="1.3" fill="currentColor"/><circle cx="12" cy="10.5" r="1.3" fill="currentColor"/><circle cx="15.5" cy="10.5" r="1.3" fill="currentColor"/></symbol>
     <symbol id="mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="m4 7 8 6 8-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
   </svg>
 
@@ -411,7 +412,10 @@
             <li><svg aria-hidden="true"><use href="#check"></use></svg>You approve first</li>
             <li><svg aria-hidden="true"><use href="#check"></use></svg>Fixed price</li>
           </ul>
-          <a class="mail-link" href="mailto:contato@rutorin.com"><svg aria-hidden="true"><use href="#mail"></use></svg>contato@rutorin.com</a>
+          <div class="contact-links">
+            <a class="mail-link" href="mailto:contato@rutorin.com"><svg aria-hidden="true"><use href="#mail"></use></svg>contato@rutorin.com</a>
+            <a class="mail-link" href="https://discord.gg/ftcAz93HRw" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#chat"></use></svg>Join our Discord<span class="visually-hidden"> (opens in a new tab)</span></a>
+          </div>
         </div>
         <!-- Formulário: envia para /api/contato (função do Cloudflare Pages), que repassa ao Worker rutorin-contato. Veja LEIA-ME.md. -->
         <form class="contact-form reveal" data-endpoint="/api/contato" data-email="contato@rutorin.com" novalidate>
@@ -454,6 +458,7 @@
         <a href="../blog/">Blog</a>
         <a href="#duvidas">FAQ</a>
         <a href="https://ko-fi.com/rutorin/shop" target="_blank" rel="noopener noreferrer">Shop</a>
+        <a href="https://discord.gg/ftcAz93HRw" target="_blank" rel="noopener noreferrer">Discord</a>
         <a href="#contato">Contact</a>
       </nav>
     </div>
