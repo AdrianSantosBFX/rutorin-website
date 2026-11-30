@@ -52,7 +52,7 @@ de um pacote da home ficar diferente do catálogo.
 1. **Preços**: estão no catálogo (`servicos/` e `en/services/`) e nos cards da home. Veja a seção acima.
 2. **Promessas**: "resposta em até 24h", "poucas vagas por mês" e "ajustes incluídos" precisam ser verdade na prática.
 3. **Formulário**: ative o envio de e-mails seguindo a seção "Formulário de contato" abaixo.
-4. **E-mail**: crie `contato@rutorin.com` no Email Routing da Cloudflare, encaminhando para o seu Yahoo.
+4. **E-mail**: crie `contact@rutorin.com` no Email Routing da Cloudflare, encaminhando para o seu Yahoo.
 5. **Projetos**: a Fase 5 mostra o exemplo fictício "Pixel Pato" e o próprio rutorin.com. Troque pelo primeiro case real
    assim que tiver (mantenha sempre claro o que é exemplo e o que é trabalho de cliente).
 
@@ -90,7 +90,7 @@ para a pessoa. O formulário tem proteção contra robôs (campo invisível e te
 
 **Se não chegar:** abra **Workers & Pages → rutorin-contato → Logs** e envie de novo. O log mostra o motivo
 (por exemplo `E_SENDER_DOMAIN_NOT_AVAILABLE`). Nesse caso, ative o envio para o domínio em **Email → Email Sending**
-no painel da Cloudflare. Enquanto o envio não funcionar, o site mostra ao visitante o endereço contato@rutorin.com,
+no painel da Cloudflare. Enquanto o envio não funcionar, o site mostra ao visitante o endereço contact@rutorin.com,
 então nenhum contato se perde.
 
 Os arquivos `LEIA-ME.md`, `README.md`, `worker-contato/` e `functions/` não abrem no navegador
