@@ -6,6 +6,14 @@
     <atom:link href="https://rutorin.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Devlogs, tutoriais e bastidores da construção de games, game engines e projetos web.</description>
     <language>pt-BR</language>
+    <item xml:lang="en">
+      <title>Streamer Media Kit: What to Include + Free Template</title>
+      <link>https://rutorin.com/blog/streamer-media-kit/</link>
+      <guid>https://rutorin.com/blog/streamer-media-kit/</guid>
+      <pubDate>Wed, 02 Dec 2026 12:00:00 -0300</pubDate>
+      <category>Tutoriais</category>
+      <description>Create a streamer media kit sponsors can scan quickly. Use a free one-page template to share your audience, recent stream stats, content, and contact details.</description>
+    </item>
     <item>
       <title>Começando a saga: por que vou documentar tudo</title>
       <link>https://rutorin.com/blog/comecando-a-saga/</link>
