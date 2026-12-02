@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#050b2e">
+  <meta name="theme-color" content="#fbfbfd">
   <title>Rutorin · Sites e bots para streamers, devs indie e criadores</title>
   <meta name="description" content="Sites, bots para Discord e Twitch e design sob medida para streamers, devs indie e criadores. Você aprova o layout antes de qualquer linha de código. Orçamento grátis em até 24h.">
   <link rel="canonical" href="https://rutorin.com/">
@@ -67,11 +67,11 @@
     <symbol id="mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="m4 7 8 6 8-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
   </svg>
 
-  <div class="status-bar">
+  <div class="announce">
     <div class="container">
-      <span class="dot" aria-hidden="true"></span>
-      <span>rutorin://agenda <strong>vagas abertas</strong><span class="hide-sm"> · orçamento grátis em até 24h</span></span>
-      <a href="servicos/#diagnostico" class="hide-sm">Conheça o Health Check →</a>
+      <span class="announce-tag">Novidade</span>
+      <span>Health Check: um diagnóstico com os 10 pontos que mais travam o seu site ou bot.</span>
+      <a href="servicos/#diagnostico">Saiba mais →</a>
     </div>
   </div>
 
@@ -106,68 +106,62 @@
 
   <main>
     <!-- ============ HERO ============ -->
-    <section class="world" id="inicio" aria-labelledby="hero-title">
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <p class="hero-eyebrow"><svg aria-hidden="true"><use href="#sparkles"></use></svg>Para streamers, devs indie e criadores</p>
-          <h1 id="hero-title"><span>Estrutura profissional</span> <span>para quem cria na internet.</span> <span class="accent">Desde o primeiro dia.</span></h1>
-          <p class="hero-sub">Sites, link hubs, bots para Discord e Twitch e servidores organizados, feitos para você crescer, fechar parcerias e cuidar da sua comunidade. Você aprova o layout antes de qualquer linha de código.</p>
-          <div class="hero-actions">
-            <a class="button button-primary" href="#contato"><svg aria-hidden="true"><use href="#play"></use></svg><span>Começar meu projeto</span></a>
-            <a class="button button-secondary" href="servicos/"><svg aria-hidden="true"><use href="#layers"></use></svg><span>Ver serviços e preços</span></a>
-          </div>
-          <ul class="hero-proof" aria-label="Garantias">
-            <li><svg aria-hidden="true"><use href="#check"></use></svg>Orçamento grátis em até 24h</li>
-            <li><svg aria-hidden="true"><use href="#check"></use></svg>Preço e prazo fechados</li>
-            <li><svg aria-hidden="true"><use href="#check"></use></svg>Atendimento por escrito</li>
-          </ul>
+    <section class="world hero-light" id="inicio" aria-labelledby="hero-title">
+      <div class="container hero-center">
+        <p class="hero-eyebrow"><span class="dot" aria-hidden="true"></span><span class="long">Estrutura da Rutorin, do link na bio até a comunidade:</span><span class="short">Estrutura da Rutorin:</span> <em>operando</em></p>
+        <h1 id="hero-title"><span>Estrutura profissional para quem cria na internet,</span> <span class="accent">desde o primeiro dia.</span></h1>
+        <p class="hero-sub">Sites, link hubs, bots para Discord e Twitch e servidores organizados para streamers, devs indie e criadores crescerem, fecharem parcerias e cuidarem da comunidade.</p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="#camadas"><span>Comece já</span><svg aria-hidden="true"><use href="#arrow"></use></svg></a>
+          <a class="button button-ghost" href="#contato"><svg aria-hidden="true"><use href="#chat"></use></svg><span>Fale com a gente</span></a>
         </div>
+        <ul class="hero-proof" aria-label="Garantias">
+          <li><svg aria-hidden="true"><use href="#check"></use></svg>Orçamento grátis em até 24h</li>
+          <li><svg aria-hidden="true"><use href="#check"></use></svg>Preço e prazo fechados</li>
+          <li><svg aria-hidden="true"><use href="#check"></use></svg>Você aprova o layout antes</li>
+        </ul>
+      </div>
 
-        <div class="hero-visual" aria-hidden="true">
-          <div class="hero-panel">
-            <div class="panel-bar"><i></i><i></i><i></i><span>rutorin://painel-do-criador</span></div>
-            <div class="panel-body">
-              <div class="mini hub">
-                <span class="mini-label">Link hub</span>
-                <div class="hub-avatar"><span>L</span></div>
-                <strong>Luna Pixel</strong>
-                <span class="hub-live">AO VIVO</span>
-                <small>streamer · cozy games</small>
-                <span class="hub-link is-main">Assistir na Twitch</span>
-                <span class="hub-link">Mídia kit para marcas</span>
-                <span class="hub-link">Comunidade no Discord</span>
-              </div>
-              <div class="mini stat">
-                <span class="mini-label">Cliques no mês</span>
-                <strong>12.480</strong>
-                <small><span class="up">▲ 38%</span> vs. mês anterior</small>
-                <div class="bars"><i style="height:35%"></i><i style="height:48%"></i><i style="height:42%"></i><i style="height:60%"></i><i style="height:72%"></i><i style="height:100%"></i></div>
-              </div>
-              <div class="mini stat">
-                <span class="mini-label">Discord</span>
-                <strong>1.204</strong>
-                <small>membros com cargo automático</small>
-              </div>
-              <div class="terminal">
-                <pre><span class="t-line"><span class="t-dim">$</span> rutorin status --all</span>
-<span class="t-line"><span class="t-key">bot   </span> aviso de live enviado <span class="t-ok">✓</span></span>
-<span class="t-line"><span class="t-key">site  </span> online · Cloudflare <span class="t-ok">✓</span></span>
-<span class="t-line"><span class="t-key">agenda</span> <span class="t-ok">● vagas abertas</span><span class="t-cursor"></span></span></pre>
-              </div>
-            </div>
+      <div class="tools-strip" aria-label="Plataformas com que trabalhamos">
+        <p class="tools-label">Construído sobre as plataformas que o seu público já usa</p>
+        <div class="tools-marquee" aria-hidden="true">
+          <div class="tools-track">
+            <span>Twitch</span><span>Discord</span><span>YouTube</span><span>Steam</span><span>Cloudflare</span><span>Figma</span><span>Carrd</span><span>WordPress</span><span>Kick</span><span>itch.io</span>
+            <span>Twitch</span><span>Discord</span><span>YouTube</span><span>Steam</span><span>Cloudflare</span><span>Figma</span><span>Carrd</span><span>WordPress</span><span>Kick</span><span>itch.io</span>
           </div>
-          <div class="panel-float"><svg><use href="#shield"></use></svg>Layout aprovado por você</div>
+        </div>
+      </div>
+
+      <div class="container layers" id="camadas">
+        <div class="layers-head">
+          <h2>Uma estrutura completa, da primeira impressão à comunidade.</h2>
+          <p>Três camadas que trabalham juntas. Comece por uma e evolua quando fizer sentido.</p>
+        </div>
+        <div class="layers-grid">
+          <a class="layer card" href="#pacote-criador">
+            <span class="layer-num">01</span>
+            <span class="layer-kind">Camada de presença</span>
+            <h3>Sites e link hubs</h3>
+            <p>Seu endereço próprio na internet: link hub, mídia kit, site de criador ou landing page do jogo.</p>
+            <span class="layer-status"><span class="dot"></span>rutorin · site <em>online</em></span>
+          </a>
+          <a class="layer card" href="#pacote-bot">
+            <span class="layer-num">02</span>
+            <span class="layer-kind">Camada de comunidade</span>
+            <h3>Discord e bots</h3>
+            <p>Servidor organizado, cargos automáticos, avisos de live e moderação, para você parar de ser o bot da comunidade.</p>
+            <span class="layer-status"><span class="dot"></span>bot · aviso de live <em>enviado</em></span>
+          </a>
+          <a class="layer card" href="#health-check">
+            <span class="layer-num">03</span>
+            <span class="layer-kind">Camada de crescimento</span>
+            <h3>Health Check e SEO</h3>
+            <p>Diagnóstico do que trava seus resultados e ajustes para o público, as marcas e o Google te encontrarem.</p>
+            <span class="layer-status"><span class="dot"></span>health check · 10 pontos <em>priorizados</em></span>
+          </a>
         </div>
       </div>
     </section>
-
-    <!-- Faixa rolando -->
-    <div class="ticker" aria-hidden="true">
-      <div class="ticker-track">
-        <span>Sites para criadores</span><i>✦</i><span>Link hubs e mídia kits</span><i>✦</i><span>Landing pages de jogos</span><i>✦</i><span>Bots para Discord</span><i>✦</i><span>Bots para Twitch</span><i>✦</i><span>Servidores no Discord</span><i>✦</i><span>Press kits</span><i>✦</i><span>SEO</span><i>✦</i>
-        <span>Sites para criadores</span><i>✦</i><span>Link hubs e mídia kits</span><i>✦</i><span>Landing pages de jogos</span><i>✦</i><span>Bots para Discord</span><i>✦</i><span>Bots para Twitch</span><i>✦</i><span>Servidores no Discord</span><i>✦</i><span>Press kits</span><i>✦</i><span>SEO</span><i>✦</i>
-      </div>
-    </div>
 
     <!-- ============ POR QUE A RUTORIN EXISTE (Golden Circle) ============ -->
     <section class="section section-white" id="por-que" aria-labelledby="why-title">

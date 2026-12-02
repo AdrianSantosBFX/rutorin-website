@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#1035b5">
+  <meta name="theme-color" content="#fbfbfd">
   <title>Rutorin · Websites and bots for streamers, indie devs and creators</title>
   <meta name="description" content="Websites, Discord and Twitch bots, and custom design for streamers, indie devs and creators. You approve the layout before a single line of code. Free quote within 24h.">
   <link rel="canonical" href="https://rutorin.com/en/">
@@ -14,7 +14,7 @@
   <meta property="og:locale" content="en_US">
   <meta property="og:locale:alternate" content="pt_BR">
   <meta property="og:url" content="https://rutorin.com/en/">
-  <meta property="og:title" content="Rutorin · Your community deserves more than a link in bio">
+  <meta property="og:title" content="Rutorin · Pro-level setup for people who create online">
   <meta property="og:description" content="Websites, bots and custom design for streamers, indie devs and creators.">
   <meta property="og:image" content="https://rutorin.com/assets/og-image.jpg">
   <meta name="twitter:card" content="summary_large_image">
@@ -22,12 +22,11 @@
   <link rel="icon" type="image/png" sizes="192x192" href="../assets/favicon-192.png">
   <link rel="apple-touch-icon" sizes="180x180" href="../assets/apple-touch-icon.png">
   <link rel="preload" href="../assets/fredoka-600.ttf" as="font" type="font/ttf" crossorigin>
-  <link rel="preload" href="../assets/gamer-room.webp" as="image">
   <!-- Google Analytics (GA4): troque G-XXXXXXXXXX pelo seu ID e apague as linhas de comentário em volta.
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
   <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-XXXXXXXXXX');</script>
   -->
-  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="../home.css">
   <script>document.documentElement.classList.add('js')</script>
   <script src="../script.js" defer></script>
 </head>
@@ -53,16 +52,24 @@
     <symbol id="mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="m4 7 8 6 8-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
   </svg>
 
+  <div class="announce">
+    <div class="container">
+      <span class="announce-tag">New</span>
+      <span>Health Check: a checkup with the 10 issues holding your website or bot back.</span>
+      <a href="services/#diagnostico">Learn more →</a>
+    </div>
+  </div>
+
   <header class="site-header">
-    <div class="header-inner">
+    <div class="container header-inner">
       <a class="brand" href="#inicio" aria-label="Rutorin, back to top" draggable="false"><img src="../assets/rutorin-logo.webp" alt="Rutorin" width="600" height="152" draggable="false"></a>
       <nav class="desktop-nav" aria-label="Main navigation">
-        <a class="nav-link" href="#classes">Who it's for</a>
+        <a class="nav-link" href="#why">Why Rutorin</a>
         <a class="nav-link" href="services/">Services</a>
         <a class="nav-link" href="#projetos">Projects</a>
         <a class="nav-link" href="../blog/">Blog</a>
-        <a class="nav-link" href="#duvidas">FAQ</a>
-        <a class="nav-link" href="https://ko-fi.com/rutorin/shop" target="_blank" rel="noopener noreferrer">Shop<span class="visually-hidden"> (opens in a new tab)</span></a>
+        <a class="nav-link optional" href="#duvidas">FAQ</a>
+        <a class="nav-link optional" href="https://ko-fi.com/rutorin/shop" target="_blank" rel="noopener noreferrer">Shop<span class="visually-hidden"> (opens in a new tab)</span></a>
         <a class="lang-switch" href="../" hreflang="pt" lang="pt-BR" data-lang-switch="pt" aria-label="Versão em português"><svg aria-hidden="true"><use href="#globe"></use></svg>PT</a>
       </nav>
       <a class="commission-button" href="#contato"><svg class="commission-icon" aria-hidden="true"><use href="#sparkles"></use></svg><span>Start a project</span><span class="commission-sheen" aria-hidden="true"></span></a>
@@ -72,7 +79,7 @@
 
   <nav class="mobile-menu" id="mobile-menu" popover aria-label="Menu">
     <div class="mobile-menu-heading"><span>Explore Rutorin</span><button class="close-button" popovertarget="mobile-menu" popovertargetaction="hide" aria-label="Close menu"><svg><use href="#close"></use></svg></button></div>
-    <a href="#classes">Who it's for</a>
+    <a href="#why">Why Rutorin</a>
     <a href="services/">Services</a>
     <a href="#projetos">Projects</a>
     <a href="../blog/">Blog</a>
@@ -83,121 +90,155 @@
   </nav>
 
   <main>
-    <!-- ============ HERO · TITLE SCREEN ============ -->
-    <section class="world" id="inicio" aria-labelledby="hero-title">
-      <div class="hero-copy">
-        <p class="hero-eyebrow"><svg aria-hidden="true"><use href="#sparkles"></use></svg>For streamers, indie devs and creators</p>
-        <h1 id="hero-title"><span>Your community deserves</span> <span>more than a link in bio.</span></h1>
-        <p class="hero-sub">Websites, Discord and Twitch bots, and custom design, built so your audience finds you and sticks around. You approve the layout before a single line of code is written.</p>
+    <!-- ============ HERO ============ -->
+    <section class="world hero-light" id="inicio" aria-labelledby="hero-title">
+      <div class="container hero-center">
+        <p class="hero-eyebrow"><span class="dot" aria-hidden="true"></span><span class="long">Rutorin's stack, from link in bio to community:</span><span class="short">Rutorin's stack:</span> <em>operational</em></p>
+        <h1 id="hero-title"><span>Pro-level setup for people who create online,</span> <span class="accent">from day one.</span></h1>
+        <p class="hero-sub">Websites, link hubs, Discord and Twitch bots and organized servers that help streamers, indie devs and creators grow, land sponsorships and take care of their community.</p>
         <div class="hero-actions">
-          <a class="button button-primary" href="#contato"><svg aria-hidden="true"><use href="#play"></use></svg><span>Start my project</span></a>
-          <a class="button button-secondary" href="#projetos"><svg aria-hidden="true"><use href="#layers"></use></svg><span>See projects</span></a>
+          <a class="button button-dark" href="#camadas"><span>Get started</span><svg aria-hidden="true"><use href="#arrow"></use></svg></a>
+          <a class="button button-ghost" href="#contato"><svg aria-hidden="true"><use href="#chat"></use></svg><span>Talk to us</span></a>
         </div>
         <ul class="hero-proof" aria-label="Guarantees">
           <li><svg aria-hidden="true"><use href="#check"></use></svg>Free quote within 24h</li>
-          <li><svg aria-hidden="true"><use href="#check"></use></svg>No commitment</li>
-          <li><svg aria-hidden="true"><use href="#check"></use></svg>Limited spots each month</li>
+          <li><svg aria-hidden="true"><use href="#check"></use></svg>Fixed price and timeline</li>
+          <li><svg aria-hidden="true"><use href="#check"></use></svg>You approve the layout first</li>
         </ul>
       </div>
-      <div class="ambient-sparkles" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
-      <img class="cloud-divider" src="../assets/cloud-divider.webp" alt="" width="2172" height="724" aria-hidden="true">
+
+      <div class="tools-strip" aria-label="Platforms we work with">
+        <p class="tools-label">Built on the platforms your audience already uses</p>
+        <div class="tools-marquee" aria-hidden="true">
+          <div class="tools-track">
+            <span>Twitch</span><span>Discord</span><span>YouTube</span><span>Steam</span><span>Cloudflare</span><span>Figma</span><span>Carrd</span><span>WordPress</span><span>Kick</span><span>itch.io</span>
+            <span>Twitch</span><span>Discord</span><span>YouTube</span><span>Steam</span><span>Cloudflare</span><span>Figma</span><span>Carrd</span><span>WordPress</span><span>Kick</span><span>itch.io</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="container layers" id="camadas">
+        <div class="layers-head">
+          <h2>A complete setup, from first impression to community.</h2>
+          <p>Three layers that work together. Start with one and level up when it makes sense.</p>
+        </div>
+        <div class="layers-grid">
+          <a class="layer card" href="#pacote-criador">
+            <span class="layer-num">01</span>
+            <span class="layer-kind">Presence layer</span>
+            <h3>Websites and link hubs</h3>
+            <p>Your own address online: link hub, media kit, creator site or a landing page for your game.</p>
+            <span class="layer-status"><span class="dot"></span>rutorin · site <em>online</em></span>
+          </a>
+          <a class="layer card" href="#pacote-bot">
+            <span class="layer-num">02</span>
+            <span class="layer-kind">Community layer</span>
+            <h3>Discord and bots</h3>
+            <p>An organized server, auto roles, stream alerts and moderation, so you stop being your community's bot.</p>
+            <span class="layer-status"><span class="dot"></span>bot · stream alert <em>sent</em></span>
+          </a>
+          <a class="layer card" href="#health-check">
+            <span class="layer-num">03</span>
+            <span class="layer-kind">Growth layer</span>
+            <h3>Health Check and SEO</h3>
+            <p>A diagnosis of what's holding your results back, plus fixes so your audience, brands and Google can find you.</p>
+            <span class="layer-status"><span class="dot"></span>health check · 10 issues <em>ranked</em></span>
+          </a>
+        </div>
+      </div>
     </section>
 
-    <!-- ============ LEVEL 1 · GAME OVER (cost of inaction) ============ -->
-    <section class="section section-white" id="game-over" aria-labelledby="go-title">
+    <!-- ============ WHY RUTORIN EXISTS (Golden Circle) ============ -->
+    <section class="section section-white" id="why" aria-labelledby="why-title">
       <div class="container">
-        <div class="section-head reveal">
-          <span class="hud-chip"><span class="lives" aria-hidden="true"><svg><use href="#heart"></use></svg><svg class="lost"><use href="#heart"></use></svg><svg class="lost"><use href="#heart"></use></svg></span>Level 1 · Game over</span>
-          <h2 id="go-title">Putting it off has a price too.</h2>
-          <p>Without a place of your own online, every month costs you a few lives:</p>
+        <div class="why-grid">
+          <div class="reveal">
+            <span class="eyebrow">Why Rutorin exists</span>
+            <h2 id="why-title" class="why-statement">We believe people who create online deserve a professional setup <mark>from day one</mark>, not only once they've made it big.</h2>
+            <p class="why-copy">Whether you want to grow your channel, land sponsorships or just have a community and a site people enjoy visiting, your goal is the starting point of everything we build.</p>
+          </div>
+          <ol class="circle-list reveal">
+            <li><span>Why</span><div><h3>Your goal comes first</h3><p>Grow, land partnerships, organize your community. Technology is the means, not the end.</p></div></li>
+            <li><span>How</span><div><h3>Predictable and transparent</h3><p>Fixed packages, everything in writing, fair payment terms and support after delivery.</p></div></li>
+            <li><span>What</span><div><h3>Websites, bots and communities</h3><p>Link hubs, landing pages, Discord and Twitch bots, servers and the Health Check.</p></div></li>
+          </ol>
         </div>
-        <div class="grid grid-3">
-          <article class="card pain reveal">
-            <span class="pain-num">−1 life</span>
+
+        <div class="pains" id="game-over">
+          <article class="pain reveal">
+            <span class="pain-num"><svg aria-hidden="true"><use href="#heart"></use></svg>−1 life</span>
             <h3>Your audience lives on someone else's land</h3>
-            <p>One algorithm change and the reach you spent months building disappears overnight. Without a website, there's nowhere to take your audience.</p>
+            <p>One algorithm change and the reach you spent months building disappears. Without a place of your own, there's nowhere to take your audience.</p>
           </article>
-          <article class="card pain reveal">
-            <span class="pain-num">−1 life</span>
+          <article class="pain reveal">
+            <span class="pain-num"><svg aria-hidden="true"><use href="#heart"></use></svg>−1 life</span>
             <h3>Sponsorships pass you by</h3>
-            <p>Brands, publishers and press look for a professional place to understand who you are. A link in bio doesn't close deals.</p>
+            <p>Brands, publishers and press look for a professional place to understand who you are. A lone link in bio doesn't close deals.</p>
           </article>
-          <article class="card pain reveal">
-            <span class="pain-num">−1 life</span>
+          <article class="pain reveal">
+            <span class="pain-num"><svg aria-hidden="true"><use href="#heart"></use></svg>−1 life</span>
             <h3>You become your community's bot</h3>
-            <p>Announcing the stream, moderating Discord, giving roles to newcomers. Repetitive work that steals the time you should spend creating.</p>
+            <p>Announcing the stream, moderating Discord, giving roles to newcomers. Repetitive work that steals your time to create.</p>
           </article>
         </div>
-        <p class="continue-line reveal">The good news: <strong>you can win every one of those lives back.</strong></p>
       </div>
     </section>
 
-    <!-- Scrolling ticker -->
-    <div class="ticker" aria-hidden="true">
-      <div class="ticker-track">
-        <span>Creator websites</span><i>✦</i><span>Game landing pages</span><i>✦</i><span>Discord bots</span><i>✦</i><span>Twitch bots</span><i>✦</i><span>Press kits</span><i>✦</i><span>Figma design</span><i>✦</i><span>SEO</span><i>✦</i><span>Copywriting</span><i>✦</i>
-        <span>Creator websites</span><i>✦</i><span>Game landing pages</span><i>✦</i><span>Discord bots</span><i>✦</i><span>Twitch bots</span><i>✦</i><span>Press kits</span><i>✦</i><span>Figma design</span><i>✦</i><span>SEO</span><i>✦</i><span>Copywriting</span><i>✦</i>
-      </div>
-    </div>
-
-    <!-- ============ LEVEL 2 · CHOOSE YOUR CLASS ============ -->
-    <section class="section section-soft" id="classes" aria-labelledby="classes-title">
+    <!-- ============ WHO IT'S FOR ============ -->
+    <section class="section section-light" id="classes" aria-labelledby="classes-title">
       <div class="container">
         <div class="section-head reveal">
-          <span class="hud-chip">Level 2 · Choose your class</span>
+          <span class="eyebrow">Choose your class</span>
           <h2 id="classes-title">Built for people who create online.</h2>
-          <p>Every creator has a different quest. Pick yours and see what fits you.</p>
+          <p>Every creator has a different goal. See what fits yours.</p>
         </div>
         <div class="grid grid-3">
           <article class="card class-card reveal">
-            <span class="player-tag">P1</span>
-            <div class="class-icon"><svg aria-hidden="true"><use href="#headphones"></use></svg></div>
+            <div class="class-top"><div class="class-icon"><svg aria-hidden="true"><use href="#headphones"></use></svg></div><span class="player-tag">P1</span></div>
             <h3>Streamer &amp; creator</h3>
-            <p class="class-quest">Quest: turn your audience into a community and sponsorships.</p>
+            <p class="class-quest">Turn your audience into a community and sponsorships.</p>
             <ul class="check-list">
-              <li><svg aria-hidden="true"><use href="#check"></use></svg>Your own site with a stream schedule</li>
+              <li><svg aria-hidden="true"><use href="#check"></use></svg>Site or link hub with a stream schedule</li>
               <li><svg aria-hidden="true"><use href="#check"></use></svg>Media kit for brands</li>
               <li><svg aria-hidden="true"><use href="#check"></use></svg>Bots that handle chat and Discord</li>
             </ul>
-            <a class="select-button" href="#pacote-criador">Select <svg aria-hidden="true"><use href="#arrow"></use></svg></a>
+            <a class="select-button" href="#pacote-criador">See package <svg aria-hidden="true"><use href="#arrow"></use></svg></a>
           </article>
           <article class="card class-card reveal">
-            <span class="player-tag">P2</span>
-            <div class="class-icon"><svg aria-hidden="true"><use href="#gamepad"></use></svg></div>
+            <div class="class-top"><div class="class-icon"><svg aria-hidden="true"><use href="#gamepad"></use></svg></div><span class="player-tag">P2</span></div>
             <h3>Indie dev</h3>
-            <p class="class-quest">Quest: reach launch day with wishlists and press coverage.</p>
+            <p class="class-quest">Reach launch day with wishlists and press coverage.</p>
             <ul class="check-list">
               <li><svg aria-hidden="true"><use href="#check"></use></svg>Game landing page</li>
               <li><svg aria-hidden="true"><use href="#check"></use></svg>Press kit ready for journalists</li>
               <li><svg aria-hidden="true"><use href="#check"></use></svg>An organized Discord community</li>
             </ul>
-            <a class="select-button" href="#pacote-indie">Select <svg aria-hidden="true"><use href="#arrow"></use></svg></a>
+            <a class="select-button" href="#pacote-indie">See package <svg aria-hidden="true"><use href="#arrow"></use></svg></a>
           </article>
           <article class="card class-card reveal">
-            <span class="player-tag">P3</span>
-            <div class="class-icon"><svg aria-hidden="true"><use href="#news"></use></svg></div>
+            <div class="class-top"><div class="class-icon"><svg aria-hidden="true"><use href="#news"></use></svg></div><span class="player-tag">P3</span></div>
             <h3>Content site</h3>
-            <p class="class-quest">Quest: grow on Google and keep readers around.</p>
+            <p class="class-quest">Grow on Google and keep readers around.</p>
             <ul class="check-list">
               <li><svg aria-hidden="true"><use href="#check"></use></svg>Fast, well-structured website</li>
               <li><svg aria-hidden="true"><use href="#check"></use></svg>Technical and content SEO</li>
               <li><svg aria-hidden="true"><use href="#check"></use></svg>Copy that converts readers</li>
             </ul>
-            <a class="select-button" href="#missao-personalizada">Select <svg aria-hidden="true"><use href="#arrow"></use></svg></a>
+            <a class="select-button" href="#missao-personalizada">See options <svg aria-hidden="true"><use href="#arrow"></use></svg></a>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- ============ LEVEL 3 · POWER-UPS (packages and pricing) ============ -->
-    <section class="section section-blue" id="power-ups" aria-labelledby="power-title">
+    <!-- ============ SERVICES (packages and prices) ============ -->
+    <section class="section section-dark" id="power-ups" aria-labelledby="power-title">
       <div class="container">
         <div class="section-head section-head-center reveal">
-          <span class="hud-chip hud-chip-light">Level 3 · Power-ups</span>
-          <h2 id="power-title">Pick your power-up.</h2>
-          <p>Clear pricing from the start. These are the most popular; the <a class="link-light" href="services/">full catalog</a> has everything else.</p>
+          <span class="eyebrow">Power-ups</span>
+          <h2 id="power-title">Clear pricing from the start.</h2>
+          <p>These are the most popular. The <a class="link-light" href="services/">full catalog</a> has everything else.</p>
         </div>
-        <!-- Os preços abaixo precisam ser iguais aos do catálogo (en/services/index.html). -->
+        <!-- Prices below must match the catalog (en/services/index.html). -->
         <div class="grid grid-3 packages">
           <article class="card package reveal" id="pacote-criador">
             <span class="package-for">Streamers &amp; creators</span>
@@ -261,19 +302,19 @@
       </div>
     </section>
 
-    <!-- ============ LEVEL 4 · THE QUEST (process) ============ -->
-    <section class="section section-white" id="quest" aria-labelledby="quest-title">
+    <!-- ============ HOW WE WORK ============ -->
+    <section class="section section-light" id="quest" aria-labelledby="quest-title">
       <div class="container">
         <div class="section-head reveal">
-          <span class="hud-chip">Level 4 · The quest</span>
-          <h2 id="quest-title">From first chat to live site, in 4 steps.</h2>
+          <span class="eyebrow">How we work</span>
+          <h2 id="quest-title">From first chat to live project, in 4 steps.</h2>
           <p>You don't need to understand code. You just need to know where you want to go.</p>
         </div>
         <ol class="quest-path">
           <li class="reveal">
             <span class="quest-node">01</span>
             <h3>Chat</h3>
-            <p>You tell me your idea, your audience and your goal. No commitment.</p>
+            <p>You share your idea, your audience and your goal. No commitment.</p>
           </li>
           <li class="reveal">
             <span class="quest-node">02</span>
@@ -283,101 +324,89 @@
           <li class="reveal">
             <span class="quest-node">03</span>
             <h3>Approved design</h3>
-            <p>The layout is designed in Figma. I only start coding after your OK.</p>
+            <p>The layout is designed in Figma. Coding only starts after your OK.</p>
           </li>
           <li class="reveal">
             <span class="quest-node quest-node-final">04</span>
             <h3>Delivery</h3>
-            <p>Site live, bot running and you knowing how to use it all. And I'm around if you need me.</p>
+            <p>Site live, bot running and you knowing how to use it all. With support if you need it.</p>
           </li>
         </ol>
+
+        <div class="principles" id="garantias">
+          <article class="guarantee reveal">
+            <div class="guarantee-icon"><svg aria-hidden="true"><use href="#tag"></use></svg></div>
+            <h3>Predictability</h3>
+            <p>Packages with price and timeline set before we start. The price in the proposal is the final price.</p>
+          </article>
+          <article class="guarantee reveal">
+            <div class="guarantee-icon"><svg aria-hidden="true"><use href="#layers"></use></svg></div>
+            <h3>Transparency</h3>
+            <p>You also see the cheapest option that solves the problem, and understand why we recommend the other one.</p>
+          </article>
+          <article class="guarantee reveal">
+            <div class="guarantee-icon"><svg aria-hidden="true"><use href="#chat"></use></svg></div>
+            <h3>Everything in writing</h3>
+            <p>Support over chat, with every decision on record. Nothing gets lost in a call.</p>
+          </article>
+          <article class="guarantee reveal">
+            <div class="guarantee-icon"><svg aria-hidden="true"><use href="#shield"></use></svg></div>
+            <h3>You approve first</h3>
+            <p>Nothing gets coded without your OK on the layout. Revisions are part of the package.</p>
+          </article>
+          <article class="guarantee reveal">
+            <div class="guarantee-icon"><svg aria-hidden="true"><use href="#check"></use></svg></div>
+            <h3>Fair payment</h3>
+            <p>Small packages are paid upfront; larger ones are half upfront and half on delivery.</p>
+          </article>
+          <article class="guarantee reveal">
+            <div class="guarantee-icon"><svg aria-hidden="true"><use href="#refresh"></use></svg></div>
+            <h3>Support after delivery</h3>
+            <p>You're not on your own. And if you'd rather go solo, you get the code and help to migrate.</p>
+          </article>
+        </div>
       </div>
     </section>
 
-    <!-- ============ LEVEL 5 · SAVE FILES (proof) ============ -->
-    <section class="section section-soft" id="projetos" aria-labelledby="proj-title">
+    <!-- ============ PROJECTS ============ -->
+    <section class="section section-white" id="projetos" aria-labelledby="proj-title">
       <div class="container">
         <div class="section-head reveal">
-          <span class="hud-chip">Level 5 · Save files</span>
-          <h2 id="proj-title">See what I make.</h2>
-          <p>Demo projects and Rutorin's own website. Client case studies will show up here as they are delivered.</p>
+          <span class="eyebrow">Save files</span>
+          <h2 id="proj-title">See what we make.</h2>
+          <p>Demo projects and Rutorin's own setup. Client case studies will show up here as they are delivered.</p>
         </div>
         <div class="projects">
           <article class="card project project-main reveal">
-            <a class="project-shot" href="https://kirameki-game-store-template.pages.dev/" target="_blank" rel="noopener"><img src="../assets/kirameki-cover.webp" alt="Kirameki cover, a game store template, showing the home page on a laptop and the cart on a phone" width="1280" height="720" loading="lazy"></a>
+            <a class="project-shot" href="https://kirameki-game-store-template.pages.dev/" target="_blank" rel="noopener"><img src="../assets/kirameki-cover.webp" alt="Kirameki cover, a game store template, showing the home page on a computer and the cart on a phone" width="1280" height="720" loading="lazy"></a>
             <div class="project-body">
-              <span class="project-tag">Template · Game store</span><span class="project-tag project-tag-demo">Fictional products</span>
+              <div class="project-tags"><span class="project-tag">Template · Game store</span><span class="project-tag project-tag-demo">Fictional products</span></div>
               <h3>Kirameki</h3>
-              <p>A game store template with 5 pages, cart and checkout, English and Portuguese versions, light and dark themes and full documentation. Built with Bootstrap 5.3 and vanilla JavaScript, with no build step.</p>
+              <p>A game store template with 5 pages, cart and checkout, English and Portuguese, light and dark themes and full documentation. Bootstrap 5.3 and vanilla JavaScript, with no build step.</p>
               <a class="project-link" href="https://kirameki-game-store-template.pages.dev/" target="_blank" rel="noopener">See live demo <span aria-hidden="true">↗</span><span class="visually-hidden"> (opens in a new tab)</span></a>
             </div>
           </article>
-          <div class="project-side">
-            <article class="card project reveal">
-              <div class="project-body">
-                <span class="project-tag">Website · Design + code</span>
-                <h3>rutorin.com</h3>
-                <p>This very site: illustration, Figma design, code and copy. Fast and hosted on Cloudflare.</p>
-              </div>
-            </article>
-            <div class="terminal reveal" role="img" aria-label="Status: stack HTML, CSS, JavaScript, Astro and Node; Discord and Twitch bots; Figma design; AI with Claude Code and Gemini; deployed on Cloudflare; currently accepting projects.">
-              <div class="terminal-bar"><i></i><i></i><i></i><span>rutorin://status</span></div>
-              <pre><span class="t-line"><span class="t-dim">$</span> rutorin status --all</span>
-<span class="t-line"><span class="t-key">stack </span> HTML · CSS · JS · Astro · Node</span>
-<span class="t-line"><span class="t-key">bots  </span> Discord · Twitch</span>
-<span class="t-line"><span class="t-key">design</span> Figma</span>
-<span class="t-line"><span class="t-key">ai    </span> Claude Code · Gemini</span>
-<span class="t-line"><span class="t-key">deploy</span> Cloudflare</span>
-<span class="t-line"><span class="t-key">slots </span> <span class="t-ok">● accepting projects</span><span class="t-cursor" aria-hidden="true"></span></span></pre>
-            </div>
-          </div>
-          <article class="card project project-wide reveal">
-            <a class="project-shot" href="https://discord.gg/ftcAz93HRw" target="_blank" rel="noopener"><img src="../assets/rutorin-hub-cover.webp" alt="Rutorin Hub cover, a Discord support server, showing the ticket panel on a laptop and the welcome question on a phone" width="1280" height="720" loading="lazy"></a>
+          <article class="card project reveal">
+            <a class="project-shot" href="https://discord.gg/ftcAz93HRw" target="_blank" rel="noopener"><img src="../assets/rutorin-hub-cover.webp" alt="Rutorin Hub cover, a Discord support server, showing the ticket panel on a computer and the welcome question on a phone" width="1280" height="720" loading="lazy"></a>
             <div class="project-body">
-              <span class="project-tag">Discord · Support and funnel</span><span class="project-tag project-tag-live">Live server</span>
+              <div class="project-tags"><span class="project-tag">Discord · Support and funnel</span><span class="project-tag project-tag-live">Live server</span></div>
               <h3>Rutorin Hub</h3>
-              <p>The Rutorin support server, built as a sales funnel. The welcome question separates people who want to hire from community members and gives each one the right role. The ticket panel opens a private channel for questions, quotes and support. AutoMod, verification and per-category permissions keep it safe, with 100% written support in English and Portuguese.</p>
+              <p>Rutorin's support server, built as a sales funnel: the welcome question hands out the right role and the ticket panel opens a private channel for quotes and support, in English and Portuguese.</p>
               <a class="project-link" href="https://discord.gg/ftcAz93HRw" target="_blank" rel="noopener">Join the server <span aria-hidden="true">↗</span><span class="visually-hidden"> (opens in a new tab)</span></a>
             </div>
           </article>
         </div>
+        <p class="self-note reveal">This site too: Figma design, code, copy and hosting on Cloudflare.</p>
       </div>
     </section>
 
-    <!-- ============ LEVEL 6 · CONTINUE? (guarantees) ============ -->
-    <section class="section section-soft" id="garantias" aria-labelledby="cont-title">
-      <div class="container">
-        <div class="section-head section-head-center reveal">
-          <span class="hud-chip">Level 6 · Continue?</span>
-          <h2 id="cont-title">The risk is on me, not you.</h2>
-        </div>
-        <div class="grid grid-3">
-          <article class="guarantee reveal">
-            <div class="guarantee-icon"><svg aria-hidden="true"><use href="#shield"></use></svg></div>
-            <h3>You approve first</h3>
-            <p>Nothing gets coded without your OK on the layout. You see the result before it exists.</p>
-          </article>
-          <article class="guarantee reveal">
-            <div class="guarantee-icon"><svg aria-hidden="true"><use href="#tag"></use></svg></div>
-            <h3>Fixed price</h3>
-            <p>The price agreed in the proposal is the final price. No hidden extra charges.</p>
-          </article>
-          <article class="guarantee reveal">
-            <div class="guarantee-icon"><svg aria-hidden="true"><use href="#refresh"></use></svg></div>
-            <h3>Revisions included</h3>
-            <p>Revision rounds are part of the package, until it looks the way you imagined.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ LEVEL 7 · NPC TIPS (FAQ) ============ -->
-    <section class="section section-white" id="duvidas" aria-labelledby="faq-title">
+    <!-- ============ FAQ ============ -->
+    <section class="section section-light" id="duvidas" aria-labelledby="faq-title">
       <div class="container faq-layout">
         <div class="section-head reveal">
-          <span class="hud-chip">Level 7 · NPC tips</span>
+          <span class="eyebrow">NPC tips</span>
           <h2 id="faq-title">Frequently asked questions.</h2>
-          <p>Didn't find your question? <a href="#contato">Ask me directly.</a></p>
+          <p>Didn't find your question? <a href="#contato">Ask us directly.</a></p>
         </div>
         <div class="faq reveal">
           <details>
@@ -394,28 +423,27 @@
           </details>
           <details>
             <summary>What if I want to change something after delivery?</summary>
-            <p>The site is yours. Small changes can be arranged anytime, and I'll show you how to update the simple stuff on your own.</p>
+            <p>The site is yours. Small changes can be arranged anytime, and you'll learn how to update the simple stuff on your own.</p>
           </details>
           <details>
             <summary>I don't know anything about programming. Is that OK?</summary>
-            <p>Totally. You tell me about your audience and goals; the technical side is on me. Everything is explained in plain English.</p>
+            <p>Totally. You tell us about your audience and goals; Rutorin handles the technical side. Everything is explained in plain English.</p>
           </details>
           <details>
             <summary>Do you work with clients outside Brazil?</summary>
-            <p>Yes. All the work happens online and in English, so I work with creators anywhere in the world. Prices are in US dollars.</p>
+            <p>Yes. All the work happens online and in writing, so we work with creators anywhere in the world. Prices are in US dollars.</p>
           </details>
         </div>
       </div>
     </section>
 
-    <!-- ============ FINAL LEVEL · PLAYER 2 (contact) ============ -->
-    <section class="section section-final" id="contato" aria-labelledby="final-title">
-      <img class="cloud-top" src="../assets/cloud-top.webp" alt="" width="2172" height="290" aria-hidden="true" loading="lazy">
+    <!-- ============ CONTACT ============ -->
+    <section class="section section-dark section-final" id="contato" aria-labelledby="final-title">
       <div class="container final-layout">
         <div class="final-copy reveal">
-          <span class="hud-chip hud-chip-light">Final level · Player 2, ready?</span>
+          <span class="eyebrow">Player 2, ready?</span>
           <h2 id="final-title">Your project can start this week.</h2>
-          <p>Tell me your idea. Within 24h you'll get a reply with the next steps. No commitment, no runaround.</p>
+          <p>Tell us your idea. Within 24h you'll get a reply with the next steps. No commitment, no runaround.</p>
           <ul class="hero-proof final-proof">
             <li><svg aria-hidden="true"><use href="#check"></use></svg>Free quote</li>
             <li><svg aria-hidden="true"><use href="#check"></use></svg>You approve first</li>
@@ -426,7 +454,7 @@
             <a class="mail-link" href="https://discord.gg/ftcAz93HRw" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#chat"></use></svg>Join our Discord<span class="visually-hidden"> (opens in a new tab)</span></a>
           </div>
         </div>
-        <!-- Formulário: envia para /api/contato (função do Cloudflare Pages), que repassa ao Worker rutorin-contato. Veja LEIA-ME.md. -->
+        <!-- Form: posts to /api/contato (Cloudflare Pages function), which forwards to the rutorin-contato Worker. See LEIA-ME.md. -->
         <form class="contact-form reveal" data-endpoint="/api/contato" data-email="contact@rutorin.com" novalidate>
           <div class="hp-field" aria-hidden="true"><label>Site <input type="text" name="site" tabindex="-1" autocomplete="off"></label></div>
           <label>Your name
@@ -443,7 +471,7 @@
               <option>Other</option>
             </select>
           </label>
-          <label>Tell me your idea
+          <label>Tell us your idea
             <textarea name="mensagem" rows="4" required placeholder="What you have in mind and whether you have a deadline."></textarea>
           </label>
           <button class="button button-cta" type="submit"><svg aria-hidden="true"><use href="#play"></use></svg><span>Send and start</span></button>
@@ -458,10 +486,10 @@
     <div class="container footer-inner">
       <div class="footer-brand">
         <img src="../assets/rutorin-logo.webp" alt="Rutorin" width="600" height="152" loading="lazy">
-        <p>Websites, bots and design for people who live online.</p>
+        <p>Pro-level setup for people who create online, from day one.</p>
       </div>
       <nav class="footer-nav" aria-label="Footer">
-        <a href="#classes">Who it's for</a>
+        <a href="#why">Why Rutorin</a>
         <a href="services/">Services</a>
         <a href="#projetos">Projects</a>
         <a href="../blog/">Blog</a>
@@ -474,7 +502,7 @@
       </nav>
     </div>
     <div class="container footer-bottom">
-      <span>© <span data-year>2026</span> Rutorin · Handmade in Brazil</span>
+      <span>© <span data-year>2026</span> Rutorin · Made with <svg class="pixel-heart" aria-label="love"><use href="#heart"></use></svg> in Brazil</span>
       <nav class="footer-legal" aria-label="Legal documents"><a href="privacy/">Privacy Policy</a><a href="terms/">Terms of Service</a><a href="data-processing/">Data Processing</a></nav>
       <a href="mailto:contact@rutorin.com">contact@rutorin.com</a>
     </div>

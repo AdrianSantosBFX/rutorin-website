@@ -21,7 +21,9 @@ servicos/                Catálogo de serviços e preços (R$)   (en/services/ e
 blog/                    Devlog: listagem, posts, modelo de post e feed RSS
 privacidade/             Política de Privacidade          (en/privacy/)
 tratamento-de-dados/     Política de Tratamento de Dados  (en/data-processing/)
-styles.css               Visual do site inteiro
+home.css                 Visual da home (PT e EN): paleta, cabeçalho, botões, cards, rodapé
+pages.css                Visual das páginas internas (serviços, blog, posts, legais, 404); carrega depois do home.css
+styles.css               Visual antigo (não é mais usado; pode ser apagado depois do merge)
 script.js                Animações, idioma, menu, formulário e filtros do blog
 assets/                  Imagens, fonte Fredoka e cursores
 functions/api/contato.js Recebe o formulário (Cloudflare Pages Function)

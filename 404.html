@@ -4,20 +4,23 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex">
-  <meta name="theme-color" content="#0b206e">
+  <meta name="theme-color" content="#fbfbfd">
   <title>404 · Game over · Rutorin</title>
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
-  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/home.css">
+  <link rel="stylesheet" href="/pages.css">
   <style>
-    .page-404{min-height:100svh;display:grid;place-items:center;padding:2rem;text-align:center;color:#fff;background:linear-gradient(180deg,rgba(9,37,121,.92),rgba(19,58,186,.9)),url("/assets/gamer-pattern.webp") center/560px auto;background-color:#133aba}
-    .page-404 .brand-404{width:150px;margin:0 auto 2rem;display:block}
-    .page-404 .code{font-size:clamp(5rem,18vw,9rem);font-weight:700;line-height:1;-webkit-text-stroke:6px #060e4c;paint-order:stroke fill;margin:0}
-    .page-404 h1{margin:.4rem 0 .8rem;font-size:clamp(1.8rem,4vw,2.6rem)}
-    .page-404 p{margin:0 auto 1.8rem;max-width:460px;color:#dce8ff;font-size:1.1rem;line-height:1.5}
+    .page-404{position:relative;isolation:isolate;overflow:hidden}
+    .page-404::before{content:"";position:absolute;inset:0;z-index:-1;background-image:linear-gradient(#e6eaf6 1px,transparent 1px),linear-gradient(90deg,#e6eaf6 1px,transparent 1px);background-size:64px 64px;-webkit-mask-image:radial-gradient(ellipse 60% 60% at 50% 40%,#000 10%,transparent 70%);mask-image:radial-gradient(ellipse 60% 60% at 50% 40%,#000 10%,transparent 70%)}
+    .page-404 .brand-404{width:130px;margin:0 auto 2.2rem;display:block}
+    .page-404 .code{margin:0;font:600 clamp(5rem,16vw,8.5rem)/1 var(--display);letter-spacing:-.04em;background:linear-gradient(100deg,var(--blue),#16b5e0);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .page-404 h1{margin:.6rem 0 .8rem;font-size:clamp(1.7rem,3.6vw,2.4rem)}
+    .page-404 p{margin:0 auto 1.8rem;max-width:460px;color:var(--muted);font-size:1.08rem}
     .page-404 .actions{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+    .page-404 .actions .button-secondary{background:var(--white);border-color:var(--line);color:var(--ink)}
     .page-404 .lives{display:inline-flex;gap:6px;margin-bottom:1rem}
-    .page-404 p.code{margin:0 auto;max-width:none;width:100%;text-align:center;color:#fff}
-    .page-404 .lives svg{width:22px;height:22px;color:#3a4a8a;shape-rendering:crispEdges}
+    .page-404 p.code{max-width:none;width:100%}
+    .page-404 .lives svg{width:18px;height:18px;color:#d3dcf6;shape-rendering:crispEdges}
   </style>
 </head>
 <body>
