@@ -25,7 +25,7 @@ home.css                 Visual da home (PT e EN): paleta, cabeçalho, botões, 
 pages.css                Visual das páginas internas (serviços, blog, posts, legais, 404); carrega depois do home.css
 styles.css               Visual antigo (não é mais usado; pode ser apagado depois do merge)
 script.js                Animações, idioma, menu, formulário e filtros do blog
-assets/                  Imagens, fonte Fredoka e cursores
+assets/                  Imagens, fonte Plus Jakarta Sans e cursores
 functions/api/contato.js Recebe o formulário (Cloudflare Pages Function)
 worker-contato/          Worker que envia as mensagens por e-mail
 _redirects               Esconde arquivos internos do site publicado
@@ -68,4 +68,4 @@ O passo a passo completo (preços, idiomas, como publicar posts, Search Console,
 ## Licença
 
 © 2026 Rutorin. Todos os direitos reservados. O código, os textos, as ilustrações e a marca não podem ser copiados
-ou reutilizados sem autorização. A fonte Fredoka segue a própria licença (`assets/Fredoka-LICENSE.txt`).
+ou reutilizados sem autorização. A fonte Plus Jakarta Sans segue a própria licença (`assets/PlusJakartaSans-LICENSE.txt`).

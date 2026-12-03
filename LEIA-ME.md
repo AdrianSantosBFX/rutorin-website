@@ -1,6 +1,6 @@
 # Rutorin · site
 
-Home de vendas da Rutorin, construída sobre o protótipo do Figma (mesma logo, cena, Fredoka, nuvens e padrão gamer).
+Home de vendas da Rutorin, construída sobre o protótipo do Figma (o visual foi renovado depois; a fonte do site agora é a Plus Jakarta Sans).
 HTML, CSS e JavaScript puros: sem build, sem dependências.
 
 ## Ver no computador
@@ -19,7 +19,7 @@ Abrir o `index.html` com dois cliques também funciona, mas o navegador bloqueia
 index.html     conteúdo e textos de todas as seções
 styles.css     visual (cores no topo, em :root)
 script.js      animações, menu do celular, formulário
-assets/        imagens (WebP otimizado), fonte Fredoka e cursores
+assets/        imagens (WebP otimizado), fonte Plus Jakarta Sans (plus-jakarta-sans.woff, variável de 200 a 800) e cursores
 robots.txt     liberação para o Google
 sitemap.xml    mapa do site para o Google
 ```

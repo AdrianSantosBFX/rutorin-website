@@ -5,9 +5,7 @@
    Este arquivo é usado só pela home (index.html e en/index.html).
    As outras páginas continuam com styles.css.
    ========================================================= */
-@font-face{font-family:Fredoka;src:url("assets/fredoka-500.ttf") format("truetype");font-weight:500;font-display:swap}
-@font-face{font-family:Fredoka;src:url("assets/fredoka-600.ttf") format("truetype");font-weight:600;font-display:swap}
-@font-face{font-family:Fredoka;src:url("assets/fredoka-700.ttf") format("truetype");font-weight:700;font-display:swap}
+@font-face{font-family:"Plus Jakarta Sans";src:url("assets/plus-jakarta-sans.woff") format("woff");font-style:normal;font-weight:200 800;font-display:swap}
 
 /* ---------- Paleta ---------- */
 :root{
@@ -29,8 +27,8 @@
   --radius:18px;
   --gutter:clamp(40px,8vw,128px);
   --max:2000px;
-  --display:Fredoka,"Arial Rounded MT Bold",system-ui,sans-serif;
-  --body:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --display:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  --body:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
   --mono:ui-monospace,"Cascadia Code","SF Mono",Consolas,"Liberation Mono",monospace;
   --ease:cubic-bezier(.22,1,.36,1);
 }
