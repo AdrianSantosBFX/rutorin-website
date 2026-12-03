@@ -441,3 +441,12 @@ h1 .accent{background:linear-gradient(100deg,var(--cyan),#7fb2ff 60%,var(--white
 .click-effects{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:0;border:0;outline:0;overflow:hidden;background:transparent;pointer-events:none;z-index:2147483647}
 .click-effects[popover]::backdrop{background:transparent;pointer-events:none}
 .click-ripple{position:absolute;width:68px;height:68px;border:2px solid rgba(40,118,255,.55);border-radius:50%;opacity:0;pointer-events:none;background:radial-gradient(circle,rgba(48,221,255,.14),transparent 70%)}
+
+/* Preço de lançamento (pacotes da home e do catálogo) */
+.price-launch{display:table;margin:0 0 6px;padding:3px 9px;border-radius:999px;background:rgba(48,221,255,.12);color:var(--cyan);font:600 .68rem var(--mono);letter-spacing:.06em;text-transform:uppercase}
+.price s{opacity:.75}
+.svc-card .price-launch{background:#eaf1ff;color:var(--blue)}
+.svc-time{margin:-4px 0 18px;color:var(--muted);font-size:.86rem}
+.svc-plan-desc,.svc-pro-desc{margin:4px 0 12px;color:var(--text-dark);font-size:.96rem}
+.svc-feature-cta{margin-top:24px}
+.svc-feature-note{margin-top:10px;color:var(--muted);font-size:.88rem}
