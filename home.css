@@ -402,7 +402,12 @@ h1 .accent{background:linear-gradient(100deg,var(--cyan),#7fb2ff 60%,var(--white
 .button-ghost:hover{border-color:var(--blue);color:var(--blue)}
 
 /* Faixa de plataformas (no lugar de logos de clientes) */
-.tools-strip{margin-top:clamp(56px,7vw,88px)}
+/* Hero em tela cheia: ocupa a altura visível menos a faixa de aviso e o cabeçalho (~110px) */
+.hero-light{padding-top:0}
+.hero-screen{display:flex;flex-direction:column;min-height:calc(100vh - 110px);min-height:calc(100svh - 110px);padding:clamp(24px,6vh,88px) 0 clamp(20px,3.5vh,44px)}
+.hero-screen .hero-center{margin-block:auto}
+.tools-strip{margin-top:clamp(28px,5vh,72px)}
+@media (min-width:901px){.hero-light h1{font-size:clamp(2.4rem,min(5.2vw,7.6vh),4.6rem)}}
 .tools-label{text-align:center;font:600 .74rem var(--mono);letter-spacing:.1em;text-transform:uppercase;color:#8a92b2;margin-bottom:18px}
 .tools-marquee{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
 .tools-track{display:flex;gap:64px;width:max-content;animation:ticker 38s linear infinite}
