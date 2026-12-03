@@ -368,32 +368,69 @@
     });
   }
 
-  // Blog: filtro por categoria (as "fases bloqueadas" aparecem em todos os filtros)
-  const filterButtons = document.querySelectorAll('.filter-chip');
-  const postCards = document.querySelectorAll('.post-card');
-  const emptyNote = document.querySelector('.blog-empty');
-  filterButtons.forEach(button => {
-    button.addEventListener('click', () => {
-      const filter = button.dataset.filter;
-      filterButtons.forEach(b => {
-        const active = b === button;
-        b.classList.toggle('is-active', active);
-        b.setAttribute('aria-pressed', String(active));
+  // Blog: sumário do post (aberto no computador, recolhido no celular) e seção atual destacada
+  const toc = document.querySelector('.post-toc');
+  if (toc) {
+    const wide = window.matchMedia('(min-width: 1081px)');
+    const syncToc = () => { toc.open = wide.matches; };
+    syncToc();
+    wide.addEventListener('change', syncToc);
+    const tocLinks = [...toc.querySelectorAll('a[href^="#"]')];
+    tocLinks.forEach(link => link.addEventListener('click', () => { if (!wide.matches) toc.open = false; }));
+    const sections = tocLinks.map(link => document.getElementById(decodeURIComponent(link.hash.slice(1)))).filter(Boolean);
+    if ('IntersectionObserver' in window && sections.length) {
+      const tocObserver = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+          if (!entry.isIntersecting) return;
+          tocLinks.forEach(link => link.classList.toggle('is-active', link.hash === `#${entry.target.id}`));
+        });
+      }, { rootMargin: '-15% 0px -70% 0px' });
+      sections.forEach(section => tocObserver.observe(section));
+    }
+  }
+
+  // Blog: barra de progresso da leitura e botão "Copiar" nos blocos de código
+  const postBody = document.querySelector('.post-main .prose');
+  if (postBody) {
+    const progress = document.createElement('div');
+    progress.className = 'read-progress';
+    progress.setAttribute('aria-hidden', 'true');
+    document.body.append(progress);
+    let queued = false;
+    const updateProgress = () => {
+      queued = false;
+      const box = postBody.getBoundingClientRect();
+      const distance = Math.max(box.height - window.innerHeight * .5, 1);
+      const value = Math.min(1, Math.max(0, (window.innerHeight * .25 - box.top) / distance));
+      progress.style.transform = `scaleX(${value})`;
+    };
+    window.addEventListener('scroll', () => {
+      if (!queued) { queued = true; requestAnimationFrame(updateProgress); }
+    }, { passive: true });
+    updateProgress();
+
+    const copyLabel = isPt ? 'Copiar' : 'Copy';
+    postBody.querySelectorAll('pre').forEach(pre => {
+      const block = document.createElement('div');
+      block.className = 'code-block';
+      pre.before(block);
+      block.append(pre);
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.className = 'code-copy';
+      button.textContent = copyLabel;
+      button.addEventListener('click', async () => {
+        try {
+          await navigator.clipboard.writeText(pre.innerText.trim());
+          button.textContent = isPt ? 'Copiado!' : 'Copied!';
+        } catch {
+          button.textContent = isPt ? 'Não deu para copiar' : 'Could not copy';
+        }
+        setTimeout(() => { button.textContent = copyLabel; }, 2000);
       });
-      let visible = 0;
-      postCards.forEach(card => {
-        const category = card.dataset.category;
-        const show = filter === 'all' || category === filter || category === 'locked';
-        card.hidden = !show;
-        if (show && category !== 'locked') visible++;
-        if (show) animate(card, [
-          { opacity: 0, transform: 'translateY(14px) scale(.98)' },
-          { opacity: 1, transform: 'translateY(0) scale(1)' }
-        ], { duration: 380, easing });
-      });
-      if (emptyNote) emptyNote.hidden = visible > 0;
+      block.append(button);
     });
-  });
+  }
 
   // Blog: copiar link do post
   document.querySelectorAll('.copy-link').forEach(button => {

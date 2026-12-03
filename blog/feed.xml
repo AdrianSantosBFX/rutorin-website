@@ -1,34 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Devlog da Rutorin</title>
+    <title>Rutorin Blog</title>
     <link>https://rutorin.com/blog/</link>
     <atom:link href="https://rutorin.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
-    <description>Devlogs, tutoriais e bastidores da construção de games, game engines e projetos web.</description>
-    <language>pt-BR</language>
-    <item xml:lang="en">
+    <description>Practical guides for streamers, VTubers and indie devs who want a professional presence online.</description>
+    <language>en</language>
+    <item>
       <title>Indie Game Website vs Steam Page: Do You Need Both?</title>
       <link>https://rutorin.com/blog/indie-game-website-vs-steam-page/</link>
       <guid>https://rutorin.com/blog/indie-game-website-vs-steam-page/</guid>
       <pubDate>Wed, 02 Dec 2026 14:00:00 -0300</pubDate>
-      <category>Tutoriais</category>
+      <category>Guides</category>
       <description>Use this indie game website vs Steam page checklist to decide if you need a separate site for press outreach, demo links, and updates before your game launches.</description>
     </item>
-    <item xml:lang="en">
+    <item>
       <title>Streamer Media Kit: What to Include + Free Template</title>
       <link>https://rutorin.com/blog/streamer-media-kit/</link>
       <guid>https://rutorin.com/blog/streamer-media-kit/</guid>
       <pubDate>Wed, 02 Dec 2026 12:00:00 -0300</pubDate>
-      <category>Tutoriais</category>
+      <category>Guides</category>
       <description>Create a streamer media kit sponsors can scan quickly. Use a free one-page template to share your audience, recent stream stats, content, and contact details.</description>
-    </item>
-    <item>
-      <title>Começando a saga: por que vou documentar tudo</title>
-      <link>https://rutorin.com/blog/comecando-a-saga/</link>
-      <guid>https://rutorin.com/blog/comecando-a-saga/</guid>
-      <pubDate>Tue, 24 Nov 2026 12:00:00 -0300</pubDate>
-      <category>Devlog</category>
-      <description>O primeiro devlog: o que vem por aí na construção da minha game engine e nos bastidores da Rutorin.</description>
     </item>
   </channel>
 </rss>
