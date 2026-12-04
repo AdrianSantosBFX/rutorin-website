@@ -450,3 +450,18 @@ h1 .accent{background:linear-gradient(100deg,var(--cyan),#7fb2ff 60%,var(--white
 .svc-plan-desc,.svc-pro-desc{margin:4px 0 12px;color:var(--text-dark);font-size:.96rem}
 .svc-feature-cta{margin-top:24px}
 .svc-feature-note{margin-top:10px;color:var(--muted);font-size:.88rem}
+
+/* CTA final: convite para o Discord (substituiu o formulário de e-mail) */
+.discord-card{display:grid;gap:20px;padding:30px;border:1px solid var(--line-dark);border-radius:22px;background:var(--night-2);box-shadow:0 30px 70px rgba(0,0,0,.25)}
+.discord-card-head{display:flex;gap:16px;align-items:center}
+.discord-card-head h3{font-size:1.3rem;color:var(--white)}
+.discord-card-head p{margin-top:4px;color:var(--text-dark);font-size:.95rem}
+.discord-icon{flex:none;display:grid;place-items:center;width:56px;height:56px;border-radius:16px;background:#5865f2}
+.discord-icon svg{width:28px;height:28px;color:#fff}
+.discord-steps{display:grid;gap:10px;margin:0;padding:0;list-style:none;counter-reset:dstep}
+.discord-steps li{display:flex;align-items:center;gap:12px;color:#dfe6ff;counter-increment:dstep}
+.discord-steps li::before{content:counter(dstep);flex:none;display:grid;place-items:center;width:28px;height:28px;border:1px solid var(--line-dark);border-radius:9px;color:var(--cyan);font:600 .85rem var(--mono)}
+.discord-perks{padding-top:18px;border-top:1px solid var(--line-dark);color:var(--text-dark)}
+.discord-card .button{width:100%}
+.discord-alt{text-align:center;color:var(--text-dark);font-size:.88rem}
+.discord-alt a{color:var(--cyan)}

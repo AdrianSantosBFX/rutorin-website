@@ -94,11 +94,12 @@ test('nenhum segredo ou e-mail pessoal publicado nos arquivos do site', () => {
   }
 });
 
-test('o formulário aponta para /api/contato nas duas línguas', () => {
+test('o CTA final convida para o Discord nas duas línguas', () => {
   for (const pagina of ['index.html', 'en/index.html']) {
     const html = readFileSync(join(ROOT, pagina), 'utf8');
-    assert.match(html, /data-endpoint="\/api\/contato"/, pagina);
-    assert.match(html, /name="site"[^>]*tabindex="-1"/, `${pagina}: campo-armadilha`);
+    const contato = html.slice(html.indexOf('id="contato"'));
+    assert.match(contato, /class="discord-card/, `${pagina}: cartão do Discord`);
+    assert.match(contato, /href="https:\/\/discord\.gg\/[A-Za-z0-9]+"[^>]*target="_blank"[^>]*rel="noopener noreferrer"/, `${pagina}: convite do Discord`);
   }
 });
 

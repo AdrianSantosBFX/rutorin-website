@@ -431,41 +431,26 @@
         <div class="final-copy reveal">
           <span class="eyebrow">Player 2, pronto?</span>
           <h2 id="final-title">Seu projeto pode começar esta semana.</h2>
-          <p>Conte sua ideia. Em até 24h você recebe uma resposta com os próximos passos. Sem compromisso e sem enrolação.</p>
+          <p>Entre no Discord da Rutorin e conte a sua ideia. Em até 24h você recebe uma resposta com os próximos passos. Sem compromisso e sem enrolação.</p>
           <ul class="hero-proof final-proof">
             <li><svg aria-hidden="true"><use href="#check"></use></svg>Orçamento grátis</li>
             <li><svg aria-hidden="true"><use href="#check"></use></svg>Você aprova antes</li>
             <li><svg aria-hidden="true"><use href="#check"></use></svg>Preço fechado</li>
           </ul>
-          <div class="contact-links">
-            <a class="mail-link" href="mailto:contact@rutorin.com"><svg aria-hidden="true"><use href="#mail"></use></svg>contact@rutorin.com</a>
-            <a class="mail-link" href="https://discord.gg/ftcAz93HRw" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#chat"></use></svg>Comunidade no Discord<span class="visually-hidden"> (abre em nova aba)</span></a>
-          </div>
         </div>
-        <!-- Formulário: envia para /api/contato (função do Cloudflare Pages), que repassa ao Worker rutorin-contato. Veja LEIA-ME.md. -->
-        <form class="contact-form reveal" data-endpoint="/api/contato" data-email="contact@rutorin.com" novalidate>
-          <div class="hp-field" aria-hidden="true"><label>Site <input type="text" name="site" tabindex="-1" autocomplete="off"></label></div>
-          <label>Seu nome
-            <input type="text" name="nome" autocomplete="name" required>
-          </label>
-          <label>Seu e-mail
-            <input type="email" name="email" autocomplete="email" required>
-          </label>
-          <label>Qual é a sua classe?
-            <select name="classe">
-              <option>VTuber</option>
-              <option>Streamer ou PNGtuber</option>
-              <option>Vou estrear</option>
-              <option>Outro</option>
-            </select>
-          </label>
-          <label>Conte sua ideia
-            <textarea name="mensagem" rows="4" required placeholder="O que você imagina e se tem um prazo em mente."></textarea>
-          </label>
-          <button class="button button-cta" type="submit"><svg aria-hidden="true"><use href="#play"></use></svg><span>Enviar e começar</span></button>
-          <p class="form-privacy">Seus dados são usados só para responder ao seu contato. Veja a <a href="privacidade/">Política de Privacidade</a>.</p>
-          <p class="form-status" role="status" aria-live="polite"></p>
-        </form>
+        <div class="discord-card reveal">
+          <div class="discord-card-head">
+            <span class="discord-icon"><svg aria-hidden="true"><use href="#chat"></use></svg></span>
+            <div>
+              <h3>O atendimento acontece no Discord</h3>
+              <p>Rápido, por escrito e com tudo registrado.</p>
+            </div>
+          </div>
+          <ol class="discord-steps"><li>Entre no servidor pelo convite</li><li>Conte a sua ideia no canal de atendimento</li><li>Receba a resposta com os próximos passos em até 24h</li></ol>
+          <ul class="check-list discord-perks"><li><svg aria-hidden="true"><use href="#check"></use></svg>Dicas gratuitas para o seu canal</li><li><svg aria-hidden="true"><use href="#check"></use></svg>Bastidores dos projetos da Rutorin</li><li><svg aria-hidden="true"><use href="#check"></use></svg>Novidades e preços de lançamento primeiro</li></ul>
+          <a class="button button-cta" href="https://discord.gg/ftcAz93HRw" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#play"></use></svg><span>Entrar no Discord</span><span class="visually-hidden"> (abre em nova aba)</span></a>
+          <p class="discord-alt">Prefere e-mail? <a href="mailto:contact@rutorin.com">contact@rutorin.com</a></p>
+        </div>
       </div>
     </section>
   </main>

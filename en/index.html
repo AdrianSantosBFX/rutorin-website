@@ -416,41 +416,26 @@
         <div class="final-copy reveal">
           <span class="eyebrow">Player 2, ready?</span>
           <h2 id="final-title">Your project can start this week.</h2>
-          <p>Tell us your idea. Within 24h you'll get a reply with the next steps. No commitment, no runaround.</p>
+          <p>Join the Rutorin Discord and tell us your idea. Within 24h you'll get a reply with the next steps. No commitment, no runaround.</p>
           <ul class="hero-proof final-proof">
             <li><svg aria-hidden="true"><use href="#check"></use></svg>Free quote</li>
             <li><svg aria-hidden="true"><use href="#check"></use></svg>You approve first</li>
             <li><svg aria-hidden="true"><use href="#check"></use></svg>Fixed price</li>
           </ul>
-          <div class="contact-links">
-            <a class="mail-link" href="mailto:contact@rutorin.com"><svg aria-hidden="true"><use href="#mail"></use></svg>contact@rutorin.com</a>
-            <a class="mail-link" href="https://discord.gg/ftcAz93HRw" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#chat"></use></svg>Join our Discord<span class="visually-hidden"> (opens in a new tab)</span></a>
-          </div>
         </div>
-        <!-- Form: posts to /api/contato (Cloudflare Pages function), which forwards to the rutorin-contato Worker. See LEIA-ME.md. -->
-        <form class="contact-form reveal" data-endpoint="/api/contato" data-email="contact@rutorin.com" novalidate>
-          <div class="hp-field" aria-hidden="true"><label>Site <input type="text" name="site" tabindex="-1" autocomplete="off"></label></div>
-          <label>Your name
-            <input type="text" name="nome" autocomplete="name" required>
-          </label>
-          <label>Your email
-            <input type="email" name="email" autocomplete="email" required>
-          </label>
-          <label>What's your class?
-            <select name="classe">
-              <option>VTuber</option>
-              <option>Streamer or PNGtuber</option>
-              <option>About to debut</option>
-              <option>Other</option>
-            </select>
-          </label>
-          <label>Tell us your idea
-            <textarea name="mensagem" rows="4" required placeholder="What you have in mind and whether you have a deadline."></textarea>
-          </label>
-          <button class="button button-cta" type="submit"><svg aria-hidden="true"><use href="#play"></use></svg><span>Send and start</span></button>
-          <p class="form-privacy">Your data is only used to reply to you. See our <a href="privacy/">Privacy Policy</a>.</p>
-          <p class="form-status" role="status" aria-live="polite"></p>
-        </form>
+        <div class="discord-card reveal">
+          <div class="discord-card-head">
+            <span class="discord-icon"><svg aria-hidden="true"><use href="#chat"></use></svg></span>
+            <div>
+              <h3>We handle everything on Discord</h3>
+              <p>Fast, in writing and with everything on record.</p>
+            </div>
+          </div>
+          <ol class="discord-steps"><li>Join the server with the invite</li><li>Tell us your idea in the support channel</li><li>Get a reply with the next steps within 24h</li></ol>
+          <ul class="check-list discord-perks"><li><svg aria-hidden="true"><use href="#check"></use></svg>Free tips for your channel</li><li><svg aria-hidden="true"><use href="#check"></use></svg>Behind the scenes of Rutorin projects</li><li><svg aria-hidden="true"><use href="#check"></use></svg>News and launch prices first</li></ul>
+          <a class="button button-cta" href="https://discord.gg/ftcAz93HRw" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#play"></use></svg><span>Join the Discord</span><span class="visually-hidden"> (opens in a new tab)</span></a>
+          <p class="discord-alt">Prefer email? <a href="mailto:contact@rutorin.com">contact@rutorin.com</a></p>
+        </div>
       </div>
     </section>
   </main>
