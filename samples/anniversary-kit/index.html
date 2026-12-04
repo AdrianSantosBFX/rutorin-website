@@ -1,0 +1,101 @@
+<!-- AI was used to create the artwork and assist with the HTML, CSS, and JavaScript for this sample. -->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore Rutorin's sample Anniversary &amp; Milestone Kit for Lumi, with themed stream scenes, a countdown, an X announcement, event alerts, and a subscriber goal.">
+  <meta name="robots" content="noindex">
+  <title>Anniversary &amp; Milestone Kit for Lumi | Rutorin</title>
+  <link rel="icon" href="../../assets/favicon-32.png" type="image/png">
+  <link rel="stylesheet" href="anniversary-kit.css">
+  <script src="anniversary-kit.js" defer></script>
+</head>
+<body>
+  <main class="kit" aria-labelledby="kit-title">
+    <header class="kit-header">
+      <div>
+        <p class="kit-header__studio">Rutorin</p>
+        <h1 id="kit-title">Anniversary &amp; Milestone Kit</h1>
+      </div>
+      <div class="kit-header__identity">
+        <span class="lumi-logo">Lumi</span>
+      </div>
+      <p class="kit-header__caption">Sample Deliverables</p>
+    </header>
+
+    <div class="kit-layout">
+      <section class="scene-stack" aria-label="Themed stream scenes">
+        <article class="scene scene--hero surface">
+          <div class="scene-art scene-art--hero" aria-hidden="true"></div>
+          <div class="hero-copy">
+            <p class="hero-kicker">Lumi’s Debut Anniversary</p>
+            <h2 class="event-title">One Year <span>in Orbit</span></h2>
+            <p class="starting-label">Starting Soon</p>
+            <div class="countdown">
+              <span class="countdown__time" role="timer" aria-live="off">00:05:00</span>
+              <button class="countdown__control" type="button" data-duration="300" data-state="running"
+                aria-label="Pause countdown" disabled></button>
+            </div>
+          </div>
+        </article>
+
+        <div class="scene-pair">
+          <article class="scene scene--break surface">
+            <div class="scene-art scene-art--break" aria-hidden="true"></div>
+            <h2 class="scene-title">Be Right Back</h2>
+          </article>
+          <article class="scene scene--chat surface">
+            <div class="scene-art scene-art--chat" aria-hidden="true"></div>
+            <h2 class="scene-title">Just Chatting</h2>
+            <div class="stream-frames">
+              <div class="stream-frame" role="img" aria-label="Model or camera frame"></div>
+              <div class="stream-frame stream-frame--chat"><span>Chat</span></div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <div class="event-stack">
+        <section class="event-card surface" aria-labelledby="announcement-title">
+          <h2 class="event-card__heading" id="announcement-title">X Announcement</h2>
+          <figure class="announcement">
+            <div class="scene-art scene-art--announcement" aria-hidden="true"></div>
+            <figcaption class="announcement__copy">
+              <p class="event-title">One Year <span>in Orbit</span></p>
+              <p class="announcement__date">Jul 18 · 8 PM ET</p>
+            </figcaption>
+          </figure>
+        </section>
+
+        <section class="event-card event-card--alerts surface" aria-labelledby="alerts-title">
+          <h2 class="event-card__heading" id="alerts-title">Event Alerts</h2>
+          <ul class="event-alerts">
+            <li>
+              <button class="event-alert" type="button" aria-label="New Sub! Replay alert">
+                <span class="event-alert__icon" aria-hidden="true">✦</span>
+                <span>New Sub!</span>
+              </button>
+            </li>
+            <li>
+              <button class="event-alert event-alert--raid" type="button" aria-label="Thank You for the Raid! Replay alert">
+                <span class="event-alert__icon" aria-hidden="true"></span>
+                <span>Thank You for the Raid!</span>
+              </button>
+            </li>
+          </ul>
+        </section>
+
+        <section class="goal-card surface" aria-labelledby="goal-title">
+          <div class="goal-card__heading">
+            <h2 id="goal-title">Anniversary Sub Goal</h2>
+            <p class="goal-card__count" aria-hidden="true">42 / 50</p>
+          </div>
+          <progress class="goal-progress" value="42" max="50" aria-labelledby="goal-title"
+            aria-valuetext="42 of 50 subscribers">42 / 50</progress>
+        </section>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
