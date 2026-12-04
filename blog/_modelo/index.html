@@ -9,6 +9,11 @@
   4. Crie a capa do post (1200x630, JPG) em assets/blog/endereco-do-post.jpg
      e use o mesmo arquivo no og:image.
   5. Dê um id a cada <h2> e atualize o sumário ("Neste artigo") com os mesmos ids.
+  5b. Componentes de leitura (use os que fizerem sentido):
+      capa no topo (.post-figure-cover, a mesma imagem do og:image),
+      "Resumo em 30 segundos" (.post-summary) logo depois da introdução,
+      "Dica do Ruto" (.post-tip) e um CTA suave no meio (.post-inline-cta).
+      Parágrafos de até 4 linhas e uma imagem, caixa ou lista a cada 2 ou 3 telas.
   6. Adicione o card do post em blog/index.html (e em en/blog/index.html se
      o post for em inglês), o item em blog/feed.xml e os posts relacionados.
   7. Adicione o endereço do post em sitemap.xml.
@@ -124,11 +129,39 @@
           </details>
         </aside>
         <div class="post-main">
+          <!-- Capa do post: troque pelo arquivo em assets/blog/ -->
+          <figure class="post-figure-cover">
+            <img src="../../assets/og-image.jpg" alt="[Descreva a capa do post]" width="1200" height="630" fetchpriority="high" decoding="async">
+          </figure>
           <div class="prose">
             <p>[Parágrafo de abertura: em 2 ou 3 frases, diga do que o post trata e por que vale a pena ler. O Google e o leitor decidem aqui se continuam.]</p>
 
+            <aside class="post-summary" aria-labelledby="summary-title">
+              <p class="post-summary-title" id="summary-title">Resumo em 30 segundos</p>
+              <ul>
+                <li>[Principal ideia do post, em uma frase]</li>
+                <li>[Segunda ideia]</li>
+                <li>[Terceira ideia]</li>
+                <li>[O que fazer agora]</li>
+              </ul>
+            </aside>
+
             <h2 id="secao-1">[Primeiro subtítulo: use palavras que alguém digitaria no Google]</h2>
             <p>[Texto. Parágrafos curtos, de 2 a 4 frases, funcionam melhor na tela.]</p>
+
+            <aside class="post-tip">
+              <img src="../../assets/mascote/ruto-flat.svg" alt="" width="56" height="56" loading="lazy">
+              <div><p class="post-tip-label">Dica do Ruto</p><p>[Uma dica prática e curta, que o leitor pode aplicar hoje.]</p></div>
+            </aside>
+
+            <aside class="post-inline-cta">
+              <div>
+                <p class="post-inline-chip">[Produto · preço]</p>
+                <p class="post-inline-title">[Título curto do CTA]</p>
+                <p>[Uma frase ligando o problema do post ao produto da Rutorin.]</p>
+              </div>
+              <a class="button button-dark" href="../../servicos/"><span>[Ação]</span><svg aria-hidden="true"><use href="#arrow"></use></svg></a>
+            </aside>
 
             <h2 id="secao-2">[Segundo subtítulo]</h2>
             <p>[Texto com <strong>destaque</strong> e um <a href="#">link</a> se precisar.]</p>

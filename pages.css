@@ -133,11 +133,15 @@
   .post-main{grid-row:2}
 }
 .read-progress{position:fixed;top:0;left:0;z-index:30;width:100%;height:3px;transform:scaleX(0);transform-origin:0 50%;background:linear-gradient(90deg,var(--blue),var(--cyan));pointer-events:none}
-.prose{font-size:1.1rem;line-height:1.75;color:#28345e}
-.prose>*{margin:0 0 1.2em}
-.prose h2{margin:2em 0 .6em;font-size:clamp(1.5rem,2.6vw,1.9rem);color:var(--ink);scroll-margin-top:96px}
-.prose h3{margin:1.7em 0 .5em;font-size:1.3rem;color:var(--ink);scroll-margin-top:96px}
-.prose a{color:var(--blue);font-weight:500;text-underline-offset:3px}
+.prose{font-size:1.1rem;line-height:1.78;color:#222b52}
+.prose p,.prose li{text-wrap:pretty}
+.prose>p:first-child{font-size:1.24rem;line-height:1.65;color:var(--ink)}
+.prose>*{margin:0 0 1.25em}
+.prose h2{margin:2.6em 0 .7em;padding-top:1.1em;border-top:1px solid var(--line);font-size:clamp(1.5rem,2.6vw,1.9rem);color:var(--ink);scroll-margin-top:96px}
+.prose h3{margin:1.9em 0 .45em;font-size:1.28rem;color:var(--ink);scroll-margin-top:96px}
+.prose h2+h3{margin-top:.9em}
+.prose a{color:var(--blue);font-weight:500;text-decoration:underline;text-decoration-thickness:1.5px;text-decoration-color:rgba(40,118,255,.35);text-underline-offset:4px;transition:text-decoration-color .2s ease}
+.prose a:hover{text-decoration-color:currentColor}
 .prose strong{color:var(--ink);font-weight:650}
 .prose ul,.prose ol{padding-left:1.4em}
 .prose li{margin-bottom:.45em}
@@ -254,4 +258,34 @@ mark.todo{padding:1px 5px;border-radius:6px;background:#ffe58a;color:#5c4400;fon
   .ebook-cover{max-width:230px}
   .ebook-pro{grid-template-columns:1fr}
   .ebook-pro-buy{align-items:flex-start}
+}
+
+/* ---------- leitura: capa, resumo, dica do Ruto e CTA no meio ---------- */
+.post-figure-cover{margin:0 0 2.2rem}
+.post-figure-cover img{display:block;width:100%;height:auto;aspect-ratio:1200/630;border-radius:18px;border:1px solid var(--line);box-shadow:0 18px 50px rgba(16,40,120,.1)}
+.post-summary{margin:1.8em 0 2em;padding:22px 26px;border-radius:18px;background:#f3f6ff;border:1px solid #dbe4ff}
+.post-summary-title{display:flex;align-items:center;gap:9px;margin:0 0 10px;font:700 .76rem/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--blue)}
+.post-summary-title::before{content:"";width:9px;height:9px;background:currentColor;clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%)}
+.post-summary ul{margin:0;padding:0;list-style:none;display:grid;gap:8px}
+.post-summary li{position:relative;margin:0;padding-left:26px;color:var(--ink);font-size:1.02rem;line-height:1.55}
+.post-summary li::before{content:"";position:absolute;left:2px;top:.5em;width:12px;height:7px;border-left:2.4px solid var(--blue);border-bottom:2.4px solid var(--blue);transform:rotate(-45deg)}
+.post-tip{display:flex;gap:16px;align-items:flex-start;margin:1.8em 0;padding:18px 22px;border-radius:18px;background:#fff8e6;border:1px solid #f6dea0}
+.post-tip img{flex:none;width:52px;height:auto;margin-top:2px}
+.post-tip-label{margin:0 0 4px !important;font:700 .74rem/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:#a06a00}
+.post-tip p{margin:0;color:#3b3214;font-size:1rem;line-height:1.65}
+.post-inline-cta{display:flex;align-items:center;justify-content:space-between;gap:18px 28px;flex-wrap:wrap;margin:2.4em 0;padding:22px 26px;border-radius:18px;background:var(--white);border:1px solid var(--line);box-shadow:0 14px 40px rgba(16,40,120,.07)}
+.post-inline-cta>div{flex:1 1 340px}
+.post-inline-cta p{margin:0;color:var(--muted);font-size:.98rem;line-height:1.6}
+.post-inline-chip{margin-bottom:6px !important;font:700 .72rem/1 var(--mono) !important;letter-spacing:.1em;text-transform:uppercase;color:var(--blue) !important}
+.post-inline-title{margin-bottom:4px !important;color:var(--ink) !important;font-size:1.15rem !important;font-weight:700}
+.post-inline-cta .button{flex:none}
+.prose .post-inline-cta a{color:var(--white);text-decoration:none}
+@media (max-width:720px){
+  .prose{font-size:1.05rem;line-height:1.75}
+  .prose>p:first-child{font-size:1.14rem}
+  .post-figure-cover{margin-bottom:1.6rem}
+  .post-figure-cover img{border-radius:14px}
+  .post-summary,.post-tip,.post-inline-cta{padding:18px}
+  .post-tip img{width:42px}
+  .post-inline-cta .button{width:100%}
 }
