@@ -496,3 +496,33 @@
     if (!motionPreference.matches) startAmbientMotion();
   });
 })();
+
+/* Contagem regressiva do fim das vendas (e-book) */
+(() => {
+  const boxes = document.querySelectorAll('[data-sale-end]');
+  if (!boxes.length) return;
+  const pad = n => String(n).padStart(2, '0');
+  const tick = () => {
+    const now = Date.now();
+    boxes.forEach(box => {
+      const left = Date.parse(box.dataset.saleEnd) - now;
+      if (left <= 0) {
+        if (box.classList.contains('is-ended')) return;
+        box.classList.add('is-ended');
+        box.querySelectorAll('[data-sale-status]').forEach(el => { el.textContent = el.dataset.ended; });
+        box.querySelectorAll('[data-cd]').forEach(el => { el.textContent = '00'; });
+        box.querySelectorAll('[data-sale-buy]').forEach(a => {
+          a.removeAttribute('href'); a.removeAttribute('target');
+          a.setAttribute('aria-disabled', 'true');
+          const label = a.querySelector('span'); if (label) label.textContent = a.dataset.endedLabel;
+        });
+        return;
+      }
+      const s = Math.floor(left / 1000);
+      const parts = { d: Math.floor(s / 86400), h: Math.floor(s % 86400 / 3600), m: Math.floor(s % 3600 / 60), s: s % 60 };
+      box.querySelectorAll('[data-cd]').forEach(el => { el.textContent = pad(parts[el.dataset.cd]); });
+    });
+  };
+  tick();
+  setInterval(tick, 1000);
+})();

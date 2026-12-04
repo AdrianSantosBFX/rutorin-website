@@ -465,3 +465,19 @@ h1 .accent{background:linear-gradient(100deg,var(--cyan),#7fb2ff 60%,var(--white
 .discord-card .button{width:100%}
 .discord-alt{text-align:center;color:var(--text-dark);font-size:.88rem}
 .discord-alt a{color:var(--cyan)}
+
+/* escassez do e-book: selos e contagem regressiva */
+.sale-badges{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
+.sale-badge{padding:5px 11px;border-radius:999px;border:1px solid rgba(142,164,232,.45);font:600 .72rem/1.2 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:#8ea4e8}
+.sale-badge-hot{border-color:#ffc94d;background:#ffc94d;color:#050b2e}
+.sale-timer{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;margin:6px 0 22px;padding:14px 18px;border-radius:16px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12)}
+.sale-label{font:600 .74rem var(--mono);letter-spacing:.08em;text-transform:uppercase;color:#ffc94d}
+.sale-units{display:flex;gap:10px}
+.sale-unit{display:flex;flex-direction:column;align-items:center;min-width:52px}
+.sale-unit strong{font:700 1.7rem/1 var(--mono);color:var(--white);font-variant-numeric:tabular-nums}
+.sale-unit small{margin-top:4px;font:600 .62rem var(--mono);letter-spacing:.08em;text-transform:uppercase;color:#8ea4e8}
+.sale-timer-compact{display:inline-flex;margin:14px 0 0;padding:10px 14px}
+.sale-timer-compact .sale-unit{min-width:40px}
+.sale-timer-compact .sale-unit strong{font-size:1.3rem}
+.is-ended .sale-units{opacity:.4}
+.is-ended [data-sale-buy]{pointer-events:none;opacity:.55;cursor:not-allowed}
